@@ -31,9 +31,9 @@ and specific for Th17/non-Th17 cell types.
 | xxxxx     | xxxxx    | xxxxx              | xxxxx          | xxxxx               | xxxxx      | xxxxx           |
 | xxxxx     | xxxxx    | xxxxx              | xxxxx          | xxxxx               | xxxxx      | xxxxx           |
 
-*1 - Name of public data repository to which data has been submitted
-*2 - ID assigned by repository
-*3 - Brief description of analysis. Include links to scripts in Git repository and pages describing results where possible.
+- *1 - Name of public data repository to which data has been submitted
+- *2 - ID assigned by repository
+- *3 - Brief description of analysis. Include links to scripts in Git repository and pages describing results where possible.
 
 
 | Contact information          | &nbsp;|
