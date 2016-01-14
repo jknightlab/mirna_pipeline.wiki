@@ -1,6 +1,6 @@
 # microRNA analysis of ankylosing spondylitis samples
 
-## Description
+## Overview
 
 The goal of this project was to identify miRNAs specific
 for ankylosing spondylitis (compared to healthy controls)
